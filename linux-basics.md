@@ -1,29 +1,66 @@
 # Linux Basics
 
-## Users in Linux :-
+## Users in Linux
 
-1. Regular User --> This Users only have Access to their own directory.
-2. Root User [Super User]--> This Users have File Access to the file System.[ADMIN]
+### 1. Regular User
 
-sudo (Command) --> This command is use by the User who Regular User but has the access to the Root.
-sudo su (Command) --> Not recommended to use this Command
+A regular user has access only to their own files and directories.
 
-## Linux Commmands
+### 2. Root User (Super User)
 
-### pwd
+A root user has complete access to the entire file system and can perform administrative tasks.
+
+### sudo
+
+Allows a regular user to execute commands with root (administrator) privileges.
+
+Example:
+
+sudo apt update
+
+### sudo su
+
+Switches to the root user.
+
+> **Note:** It is generally recommended to use `sudo` instead of `sudo su` whenever possible.
+
+# Linux Commands
+
+## pwd
 
 Displays the current working directory.
 
-### ls
+## ls
 
 Lists files and directories.
 
 Example:
 
 ls
+
 ls -la
 
-### cd
+## ls -R
+
+Lists all files and directories recursively.
+
+## ls -a
+
+Lists all files, including hidden files.
+
+## ls -t
+
+Lists files sorted by recently modified.
+
+## ls -r
+
+Lists files in reverse order.
+
+## ls -lart
+
+Lists all files in long format, including hidden files, sorted by oldest modified first.
+
+## cd
 
 Changes the current directory.
 
@@ -31,7 +68,7 @@ Example:
 
 cd Documents
 
-### mkdir
+## mkdir
 
 Creates a new directory.
 
@@ -39,7 +76,7 @@ Example:
 
 mkdir cyber
 
-### touch
+## touch
 
 Creates a file.
 
@@ -47,34 +84,75 @@ Example:
 
 touch notes.txt
 
-### cat
+## touch .filename
 
-Displays file contents.
+Creates a hidden file.
+
+Example:
+
+touch .secret
+
+## cat
+
+Displays the contents of a file.
 
 Example:
 
 cat notes.txt
 
-### cp
+## cp
 
-Copy and paste a file
-
-Example:
-
-cp notes.txt lin/
-
-### mv
-
-To move file or folder
+Copies a file or directory.
 
 Example:
 
-cp notes.txt lin/
+cp notes.txt backup/
 
-### touch .
+## mv
 
-To Create hidden files
+Moves or renames a file or directory.
 
 Example:
 
-touch notes.txt
+mv notes.txt Documents/
+
+## history
+
+Displays previously executed commands.
+
+## top
+
+Displays running processes and system resource usage in real time.
+
+> Press **q** to exit.
+
+## echo
+
+Prints text or variable values to the terminal.
+
+Example:
+
+echo "Hello Linux"
+
+echo $HOME
+
+## chmod
+
+Changes file or directory permissions.
+
+Example:
+
+chmod +x script.sh
+
+## kill
+
+Terminates a running process using its Process ID (PID).
+
+Example:
+
+kill 1234
+
+## ps
+
+Displays information about running processes.
+
