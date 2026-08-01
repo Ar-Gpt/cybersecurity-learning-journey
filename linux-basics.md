@@ -152,7 +152,26 @@ Example:
 
 kill 1234
 
+## whoami
+
+Prints your current username.
+
 ## ps
 
 Displays information about running processes.
 
+## find
+
+Used to locate files within the file system.
+
+Example:
+
+find ~ -name doc.txt
+
+## Uname -a
+
+To see details about the operating system, kernel version, and architecture.
+
+## Uname
+
+To see the name operating system.
