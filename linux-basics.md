@@ -175,3 +175,7 @@ To see details about the operating system, kernel version, and architecture.
 ## Uname
 
 To see the name operating system.
+
+## clang file.c -o file
+
+create a platform for complier to run code
